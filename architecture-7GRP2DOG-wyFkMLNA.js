@@ -1,0 +1,1 @@
+import{b as v,y as C}from"./chunk-DNrP2qKU.js";import"./main-FWZTZA5C.js";export{v as createArchitectureServices};

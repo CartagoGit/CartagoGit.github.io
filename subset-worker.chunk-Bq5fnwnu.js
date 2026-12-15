@@ -1,0 +1,1 @@
+import{i as sQ,r as nQ}from"./chunk-Bi4WSLxx.js";import"./chunk-CkUMUyRn.js";import"./main-FWZTZA5C.js";var i=import.meta.url?new URL(import.meta.url):void 0;typeof window>`u`&&typeof self<`u`&&(self.onmessage=async a=>{if(a.data.command===nQ.Subset){let t=await sQ(a.data.arrayBuffer,a.data.codePoints);self.postMessage(t,{transfer:[t]})}});export{i as WorkerUrl};
