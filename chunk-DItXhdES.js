@@ -1,0 +1,1 @@
+function n(e){if(e){try{(e.getContext(`webgl2`)??e.getContext(`webgl`))?.getExtension(`WEBGL_lose_context`)?.loseContext()}catch{}e.width=0,e.height=0}}function o(e){if(e)for(let t of e.querySelectorAll(`canvas`))n(t)}export{o as n,n as t};
